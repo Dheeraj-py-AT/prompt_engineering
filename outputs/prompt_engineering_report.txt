@@ -1,0 +1,66 @@
+======================================================================
+PROMPT ENGINEERING COMPARISON REPORT
+======================================================================
+
+📊 SUMMARY STATISTICS:
+  Total Examples: 5
+  Average Bad Prompt Score: 2.1/10
+  Average Good Prompt Score: 5.6/10
+  Average Improvement: 168.1%
+
+📋 DETAILED COMPARISONS:
+
+1. EMAIL WRITING
+----------------------------------------------------------------------
+Bad Prompt: "Write email"
+  Score: 2.2/10
+
+Good Prompt: "Write a professional email to a client apologizing for a 2-day project delay. To..."
+  Score: 5.2/10
+
+Improvement: 136.4%
+Key Change: 517% more detailed, includes specific information, professional tone, actionable details
+
+2. CODE GENERATION
+----------------------------------------------------------------------
+Bad Prompt: "make function"
+  Score: 1.8/10
+
+Good Prompt: "Write a Python function that calculates compound interest. Inputs: principal (fl..."
+  Score: 5.8/10
+
+Improvement: 222.2%
+Key Change: Correct formula, proper documentation, example included, clear parameter names
+
+3. DATA ANALYSIS
+----------------------------------------------------------------------
+Bad Prompt: "analyze sales"
+  Score: 2.2/10
+
+Good Prompt: "Analyze Q4 2023 sales data. Calculate: total revenue, month-over-month growth %,..."
+  Score: 6.2/10
+
+Improvement: 181.8%
+Key Change: Structured data, specific metrics, actionable insights, visual formatting
+
+4. CONTENT SUMMARIZATION
+----------------------------------------------------------------------
+Bad Prompt: "summarize this"
+  Score: 2.2/10
+
+Good Prompt: "Summarize this 2000-word article about climate change in exactly 3 bullet points..."
+  Score: 5.8/10
+
+Improvement: 163.6%
+Key Change: Specific facts, quantifiable data, structured format, meets exact requirements
+
+5. CREATIVE WRITING
+----------------------------------------------------------------------
+Bad Prompt: "write story"
+  Score: 2.2/10
+
+Good Prompt: "Write a 100-word micro-story about a robot learning human emotions. Genre: scien..."
+  Score: 5.2/10
+
+Improvement: 136.4%
+Key Change: Meets word count, sensory details, emotional arc, present tense, engaging narrative

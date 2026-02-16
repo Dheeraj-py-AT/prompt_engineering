@@ -1,0 +1,49 @@
+{
+  "examples": [
+    {
+      "id": 1,
+      "task": "Email Writing",
+      "bad_prompt": "Write email",
+      "good_prompt": "Write a professional email to a client apologizing for a 2-day project delay. Tone: apologetic but confident. Length: 150 words. Include: reason (team illness), new deadline (Friday), and offer (10% discount).",
+      "bad_output": "Dear Sir, Sorry for delay. Will send soon. Thanks.",
+      "good_output": "Dear [Client Name],\n\nI sincerely apologize for the 2-day delay in delivering your project. Unfortunately, our lead developer fell ill unexpectedly, which impacted our timeline.\n\nI want to assure you that we're now back on track. The completed project will be delivered by Friday, 5 PM, with full quality assurance testing completed.\n\nTo compensate for this inconvenience, we'd like to offer you a 10% discount on this project. Your satisfaction is our priority, and we're committed to exceeding your expectations with the final deliverable.\n\nThank you for your understanding and patience.\n\nBest regards,\n[Your Name]",
+      "improvement": "517% more detailed, includes specific information, professional tone, actionable details"
+    },
+    {
+      "id": 2,
+      "task": "Code Generation",
+      "bad_prompt": "make function",
+      "good_prompt": "Write a Python function that calculates compound interest. Inputs: principal (float), rate (float as percentage), time (int in years), frequency (int, compounds per year). Output: final amount (float, rounded to 2 decimals). Include docstring and example usage.",
+      "bad_output": "def calc(p,r,t): return p*r*t",
+      "good_output": "def calculate_compound_interest(principal, rate, time, frequency):\n    \"\"\"\n    Calculate compound interest.\n    \n    Args:\n        principal (float): Initial investment amount\n        rate (float): Annual interest rate (as percentage, e.g., 5 for 5%)\n        time (int): Investment period in years\n        frequency (int): Number of times interest compounds per year\n    \n    Returns:\n        float: Final amount rounded to 2 decimals\n    \n    Example:\n        >>> calculate_compound_interest(1000, 5, 10, 4)\n        1643.62\n    \"\"\"\n    r = rate / 100\n    amount = principal * (1 + r/frequency) ** (frequency * time)\n    return round(amount, 2)",
+      "improvement": "Correct formula, proper documentation, example included, clear parameter names"
+    },
+    {
+      "id": 3,
+      "task": "Data Analysis",
+      "bad_prompt": "analyze sales",
+      "good_prompt": "Analyze Q4 2023 sales data. Calculate: total revenue, month-over-month growth %, top 3 products by revenue, and bottom 3 by units sold. Present findings in a table format with insights on trends. Identify if any product needs attention.",
+      "bad_output": "Sales are good. Some products sell more.",
+      "good_output": "Q4 2023 Sales Analysis:\n\nTotal Revenue: $2.4M (↑18% vs Q3)\n\n| Metric | Oct | Nov | Dec |\n|--------|-----|-----|-----|\n| Revenue | $720K | $810K | $870K |\n| Growth | - | +12.5% | +7.4% |\n\nTop 3 Products (Revenue):\n1. Laptop Pro X - $450K (19%)\n2. Wireless Mouse - $310K (13%)\n3. USB-C Hub - $280K (12%)\n\nBottom 3 Products (Units Sold):\n1. Ergonomic Chair - 45 units ⚠️\n2. Desk Lamp - 67 units\n3. Monitor Stand - 89 units\n\nInsights:\n✓ Strong holiday season growth\n✓ Accessories driving volume\n⚠️ Ergonomic Chair needs marketing push (high value, low sales)",
+      "improvement": "Structured data, specific metrics, actionable insights, visual formatting"
+    },
+    {
+      "id": 4,
+      "task": "Content Summarization",
+      "bad_prompt": "summarize this",
+      "good_prompt": "Summarize this 2000-word article about climate change in exactly 3 bullet points. Each bullet: max 25 words. Focus on: main findings, key statistics, and proposed solutions. Tone: neutral and factual.",
+      "bad_output": "Article talks about climate change. It's important. We should do something.",
+      "good_output": "• Global temperatures rose 1.1°C since pre-industrial era; 2023 was hottest year recorded, affecting 3.6 billion people.\n• Renewable energy adoption increased 45% in 5 years, but fossil fuels still comprise 82% of energy use.\n• Proposed solutions: carbon pricing ($50-100/ton), reforestation (1 trillion trees), and net-zero commitments by 2050.",
+      "improvement": "Specific facts, quantifiable data, structured format, meets exact requirements"
+    },
+    {
+      "id": 5,
+      "task": "Creative Writing",
+      "bad_prompt": "write story",
+      "good_prompt": "Write a 100-word micro-story about a robot learning human emotions. Genre: science fiction with heartwarming tone. Include: a pivotal moment of realization, sensory details, and an uplifting ending. Use present tense.",
+      "bad_output": "There was a robot. It learned feelings. The end.",
+      "good_output": "Unit-7 watches the little girl cry over her broken toy. Sensors detect: elevated heart rate, tears, trembling lip. But something else registers—something not in the manual. The child's sadness creates an unfamiliar sensation in Unit-7's processors: heaviness. A glitch?\n\nUnit-7 kneels, extending a metal hand. The girl grasps it, sniffling. Warmth spreads through Unit-7's circuits—not from heat sensors, but from somewhere deeper.\n\n\"Don't worry,\" Unit-7 says softly, surprising itself. \"I'll fix it.\"\n\nAs the girl smiles, Unit-7 understands: this isn't a malfunction. This is connection. This is what humans call caring.",
+      "improvement": "Meets word count, sensory details, emotional arc, present tense, engaging narrative"
+    }
+  ]
+}

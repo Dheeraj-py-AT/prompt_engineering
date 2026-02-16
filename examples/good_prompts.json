@@ -1,0 +1,39 @@
+{
+  "techniques": {
+    "clear_instructions": {
+      "name": "Clear & Specific Instructions",
+      "description": "Provide explicit details about what you want",
+      "bad": "Explain AI",
+      "good": "Explain artificial intelligence in 3 paragraphs for a 10-year-old. Use simple analogies (like comparing it to how the brain works). Avoid technical jargon.",
+      "key_elements": ["Specific length", "Target audience", "Format requirements", "Tone/style", "What to avoid"]
+    },
+    "few_shot_learning": {
+      "name": "Few-Shot Examples",
+      "description": "Show examples of what you want",
+      "bad": "Translate to formal English",
+      "good": "Translate casual text to formal English.\n\nExample 1:\nCasual: 'hey, wanna grab coffee?'\nFormal: 'Would you like to meet for coffee?'\n\nExample 2:\nCasual: 'thx for the help!'\nFormal: 'Thank you for your assistance.'\n\nNow translate: 'can u send that file asap?'",
+      "key_elements": ["2-3 examples", "Input-output pairs", "Consistent format", "Clear pattern"]
+    },
+    "chain_of_thought": {
+      "name": "Chain-of-Thought Reasoning",
+      "description": "Ask for step-by-step thinking",
+      "bad": "Is this investment good?",
+      "good": "Analyze this investment opportunity. Think step-by-step:\n1. Calculate the ROI using the 5-year projection\n2. Compare it to industry average (8%)\n3. Assess the risks mentioned\n4. Consider the market conditions\n5. Give final recommendation with reasoning\n\nData: $100K investment, projected $180K return in 5 years, tech sector, medium risk.",
+      "key_elements": ["Numbered steps", "Show reasoning", "Break down complexity", "Logical progression"]
+    },
+    "role_prompting": {
+      "name": "Role/Persona Assignment",
+      "description": "Assign a specific role or expertise",
+      "bad": "Review this code",
+      "good": "You are a senior Python developer with 10 years of experience in fintech applications. Review this code for:\n- Security vulnerabilities\n- Performance bottlenecks\n- PEP 8 compliance\n- Potential bugs\n\nProvide specific line numbers and suggest improvements.\n\n[Code here]",
+      "key_elements": ["Specific expertise", "Years of experience", "Focus areas", "Output format"]
+    },
+    "output_formatting": {
+      "name": "Structured Output Format",
+      "description": "Specify exactly how output should look",
+      "bad": "Compare these products",
+      "good": "Compare iPhone 15 vs Samsung S24. Format as:\n\n| Feature | iPhone 15 | Samsung S24 | Winner |\n|---------|-----------|-------------|--------|\n| Camera  | [details] | [details]   | [X]    |\n| Battery | [details] | [details]   | [X]    |\n| Price   | [details] | [details]   | [X]    |\n\nThen provide 2-sentence recommendation for: (a) photographers (b) business users",
+      "key_elements": ["Exact format", "Visual structure", "Comparison framework", "Segmented audience"]
+    }
+  }
+}

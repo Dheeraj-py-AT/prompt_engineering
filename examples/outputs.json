@@ -1,0 +1,18 @@
+{
+  "metrics": {
+    "bad_prompts_avg": {
+      "word_count": 8,
+      "specificity_score": 2,
+      "clarity_score": 3,
+      "actionability_score": 2,
+      "usefulness_rating": 2.5
+    },
+    "good_prompts_avg": {
+      "word_count": 42,
+      "specificity_score": 9,
+      "clarity_score": 9,
+      "actionability_score": 10,
+      "usefulness_rating": 9.2
+    }
+  }
+}
